@@ -1,0 +1,3 @@
+## 2025-03-13 - [Accessibility: ARIA Labels for Icon-only Buttons]
+**Learning:** Icon-only buttons without explicit labels are inaccessible to screen reader users and provide poor UX when the title attribute is the only source of context. In monolithic HTML/JS apps, state changes (like toggling modes or changing button icons) must also update accessibility attributes to reflect the current UI state.
+**Action:** Always include `aria-label` for icon-only buttons and ensure any JavaScript logic that updates the button's `title` or function also updates the `aria-label` and/or `aria-pressed` states.
