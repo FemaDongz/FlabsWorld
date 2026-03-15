@@ -1,0 +1,3 @@
+## 2025-03-15 - [Accessibility & Focus Feedback]
+**Learning:** In glassmorphism-heavy UIs with many icon-only buttons, standard focus indicators can often be too subtle or lost against complex backgrounds. Combining explicit ARIA labels with container-level focus feedback (using `:focus-within`) significantly improves both accessibility for screen readers and visual orientation for keyboard users.
+**Action:** When working with "glass" containers that hold multiple interactive elements, always implement a `:focus-within` state to highlight the active area and ensure every icon-only button has a descriptive `aria-label`.
