@@ -1,0 +1,3 @@
+## 2025-05-15 - [Monolithic UI Maintenance & Input Focus]
+**Learning:** In large monolithic HTML files (e.g., `test 1.html`), small CSS enhancements like `:focus-within` provide significant accessibility and visual feedback with minimal code footprint. However, automated reviewers may misinterpret targeted patches in such files as "massive redesigns" due to the overall file size.
+**Action:** Always use `replace_with_git_merge_diff` for targeted modifications and provide a concise summary of the specific lines changed to clarify that the scope is limited to micro-UX. Use `:focus-within` on input wrappers to improve interaction clarity in glassmorphism UIs.
