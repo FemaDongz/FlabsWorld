@@ -1,0 +1,3 @@
+## 2026-03-23 - Accessibility and Focus States in Monolithic UIs
+**Learning:** Monolithic HTML files with complex CSS often lack consistent accessibility labels and visual focus indicators for nested elements. Adding `aria-label` to icon-only buttons and using `:focus-within` on container wrappers significantly improves the experience for both screen reader users and keyboard navigators.
+**Action:** Always check for `title` attributes on icon buttons and ensure they have a corresponding `aria-label`. Use `:focus-within` to provide container-level feedback when child inputs are active in "glassmorphism" or floating UI designs.
