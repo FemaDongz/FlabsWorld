@@ -1,0 +1,3 @@
+## 2025-05-15 - [Visual Feedback & Accessibility]
+**Learning:** In glassmorphism UIs, standard focus outlines can be visually jarring or insufficiently clear. Using `:focus-within` on a parent container to update its border provides a more integrated and prominent signal of the active input area. Additionally, icon-only buttons in complex UIs frequently lack the `aria-label` necessary for screen readers, even when a `title` is present.
+**Action:** Always apply `:focus-within` to input wrappers in glassmorphism designs and ensure every icon-only button has a descriptive `aria-label` mirroring its `title`.
