@@ -1,0 +1,3 @@
+## 2025-05-15 - Accessibility in Monolithic Glassmorphism UIs
+**Learning:** Monolithic HTML applications often overlook basic accessibility features like ARIA labels for icon-only buttons, relying incorrectly on `title` attributes which aren't always announced by screen readers. Furthermore, focus states in dark-mode glassmorphism interfaces require high-contrast indicators and container-level highlights (`:focus-within`) to be truly effective for keyboard navigation.
+**Action:** Always audit static and dynamically generated buttons for `aria-label`. Use `*:focus-visible` for universal focus indicators and apply `:focus-within` to key interactive regions like chat inputs to provide clear visual grounding. Always scan for and remove hardcoded API keys in such files.
