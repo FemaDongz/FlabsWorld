@@ -1,0 +1,3 @@
+## 2025-06-01 - [Accessibility & Structural Integrity]
+**Learning:** Wrapping `<button>` elements inside `<a>` tags is invalid HTML and creates nested interactive elements, which can confuse screen readers and lead to inconsistent keyboard navigation behavior. Additionally, icon-only buttons that change state (e.g., Send vs. Stop) must have their `aria-label` updated dynamically in sync with their `title` and inner content.
+**Action:** Always use `<div>` or other non-interactive containers to wrap buttons for styling purposes. Ensure all state-changing buttons have JavaScript logic to update their `aria-label` whenever the button's purpose changes.
